@@ -6,6 +6,16 @@ abweichen. Diese Übersicht dokumentiert Änderungen, keine garantierte Modellbe
 Für frühere Details bleiben die Versionsdokumente und das
 [Roadmap-Archiv](docs/roadmap-archiv-bis-0.24.md) erhalten.
 
+## Generator 0.27.0 · Regelbasis 0.23.0
+
+- Echte Überraschung ermöglicht der überraschenden Seite einen freien Angriff
+  vor Initiative. Wenn der Kampf weitergeht, beginnt Runde eins mit regulären
+  Zügen für alle aktiven Beteiligten.
+- Für neue Heiler kann der Bogen einfache Einzelheilung ohne Fokus und stärkere
+  Heilung mit Fokus vorsehen. Der einzelne Zauber legt Ziele, Kosten und
+  Wiederholbarkeit fest; die Heilwürfe bleiben bestehen.
+- Zwei [Kurztests](docs/tests/kampf-k3-kurztest.md) prüfen den Ablauf im Spielchat.
+
 ## Generator 0.26.0 · Regelbasis 0.22.0
 
 - Kampferöffnung trennt Ansage und Ausführung. Ein tatsächlich vorgezogener Zug

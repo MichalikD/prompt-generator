@@ -137,3 +137,11 @@ nur daraus abgeleitete offene Arbeit wird in der Roadmap präzisiert.
 
 Die [K2-Kurztests](tests/kampf-k2-kurztest.md) prüfen die 0.22-Regelentscheidungen
 an drei festen Abläufen. Sie ersetzen keine Prüfung der Modellbefolgung im Spielchat.
+
+Im anschließenden K2-Spielchat liefen Initiative, überraschende Eröffnung und
+Heilwürfe mit den tatsächlich eingegebenen Würfen korrekt. Der erfolgreiche
+Initiativewurf im Hinterhalt zeigte jedoch, dass die vorgezogene Aktion in diesem
+Fall keinen spürbaren Gewinn brachte. Bei der zweiten Heilung wurde der
+Rundenwechsel nicht vollständig ausgespielt. Die
+[K3-Kurztests](tests/kampf-k3-kurztest.md) prüfen deshalb beide möglichen
+Initiativreihenfolgen sowie Heilung mit und ohne Fokus über den Rundenwechsel.
