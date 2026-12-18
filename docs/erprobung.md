@@ -145,3 +145,12 @@ Fall keinen spürbaren Gewinn brachte. Bei der zweiten Heilung wurde der
 Rundenwechsel nicht vollständig ausgespielt. Die
 [K3-Kurztests](tests/kampf-k3-kurztest.md) prüfen deshalb beide möglichen
 Initiativreihenfolgen sowie Heilung mit und ohne Fokus über den Rundenwechsel.
+
+Im K3-Spielchat mit 0.23.0 blieb der freie Überraschungsangriff zusätzlich zum
+regulären Zug erhalten. Die Wache gewann die reguläre Reihenfolge; der
+Gegenfall mit einem ursprünglichen Initiativesieg der Spielfigur wurde nicht
+gespielt. Heilung ohne Fokus, vollständiger Rundenwechsel und einmalige
+Fokuskosten für Gruppenheilung funktionierten bei Erfolg und Fehlschlag; im
+Erfolgsfall galt ein gemeinsamer W6 für beide Ziele. Beide Starts enthielten
+die Sollabläufe, benutzten aber abweichende tatsächliche Würfe. Das ist kein
+Nachweis für dieselbe Befolgung im Langlauf.
