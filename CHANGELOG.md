@@ -6,6 +6,17 @@ abweichen. Diese Übersicht dokumentiert Änderungen, keine garantierte Modellbe
 Für frühere Details bleiben die Versionsdokumente und das
 [Roadmap-Archiv](docs/roadmap-archiv-bis-0.24.md) erhalten.
 
+## Generator 0.26.0 · Regelbasis 0.22.0
+
+- Kampferöffnung trennt Ansage und Ausführung. Ein tatsächlich vorgezogener Zug
+  zählt in Runde eins; Initiativeboni oder ein bestätigter bedingter erster Zug
+  verändern die Reihenfolge, nie die Anzahl der Züge.
+- Heilzauber für Spielerfiguren und NSC würfeln W20 gegen SG und bei Erfolg den
+  Effektwürfel ihres Bands. Normale Rast, Erste Hilfe, optionale Angriffsschadenswürfel
+  und bestätigte Ausnahmen bleiben bei ihren jeweiligen Regeln.
+- Startpaket und KI-Figurentemplate spiegeln die neue Heilregel; keine Änderung
+  am Figurenformat. Drei kurze Prüfszenen dokumentieren die erwarteten Abläufe.
+
 ## Generator 0.25.0 · Regelbasis 0.21.0
 
 - K1-Kampfkern: normal / kontrolliert (−2 Angriff, Gleichgewicht stören) / riskant

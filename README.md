@@ -3,7 +3,16 @@
 [Offene Roadmap](docs/roadmap.md) · [Changelog](CHANGELOG.md) ·
 [Erprobung und Erhaltungsziele](docs/erprobung.md)
 
-## Aktuell: Taktische Kämpfe, dynamischer Umfang und Darstellung · Generator 0.25.0
+## Aktuell: Kampferöffnung und Heilmagie · Generator 0.26.0
+
+Regelbasis **0.22.0** zählt eine echte überraschende Eröffnung als Zug der
+ersten Runde. Bei kampfbereiten Gegnern kommt die Zugfolge vor der erzählten
+Aktion. Heilzauber verwenden einen W20 gegen einen angesagten SG und bei Erfolg
+einen W4, W6 oder W8 für die Heilmenge, unabhängig von optionalen Schadenswürfeln.
+Bestätigte Ausnahmen und laufende Kampagnen bleiben verbindlich.
+Die [K2-Kurztests](docs/tests/kampf-k2-kurztest.md) enthalten drei prüfbare Abläufe.
+
+## Vorheriger Stand: Taktische Kämpfe, dynamischer Umfang und Darstellung · Generator 0.25.0
 
 Die Regelbasis **0.21.0** übernimmt den erprobten K1-Kern. Normale, kontrollierte
 und riskante Angriffe unterscheiden Trefferchance und Wirkung, nicht den Schaden.
