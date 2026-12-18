@@ -47,7 +47,7 @@ Development records improvements already received, not a mandatory advancement p
 
 For a requested JSON export, preserve the supplied schema/field names, distinguish start and current sheets, retain the original when available, and mark the draft unconfirmed until the player reviews it. A readable sheet remains valid for ordinary play; do not require JSON just to start.
 
-New healing spells use the healing procedure in Checks and Combat. In the ability record, put the healing band in effect, damage as None, and specify range, targets, action, resource cost on failure and recharge before confirmation. Define a companion healer’s material limits too.
+New healing spells use the healing procedure in Checks and Combat. In the ability record, put the healing band in effect, damage as None, and specify range, targets, action, focus cost on success and failure, repeatability outside combat and any recharge before confirmation. For a healer, propose a modest zero-focus single-target spell and a stronger or multi-target spell that spends focus when the concept supports both. Define a companion healer’s material limits too. Preserve confirmed spells.
 
 ## Weapon records
 

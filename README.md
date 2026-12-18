@@ -3,7 +3,15 @@
 [Offene Roadmap](docs/roadmap.md) · [Changelog](CHANGELOG.md) ·
 [Erprobung und Erhaltungsziele](docs/erprobung.md)
 
-## Aktuell: Kampferöffnung und Heilmagie · Generator 0.26.0
+## Aktuell: Überraschungsangriff und Heilerentwurf · Generator 0.27.0
+
+Regelbasis **0.23.0** erlaubt einer tatsächlich überraschenden Seite einen freien
+Angriff vor Initiative. Danach beginnt Runde eins regulär. Neue Heiler können
+einen einfachen Heilzauber ohne Fokus und eine stärkere Variante mit Fokus
+erhalten. Der Bogen legt die Bedingungen fest. Die [Kurztests](docs/tests/kampf-k3-kurztest.md)
+decken beide Änderungen ab; laufende Kampagnen wechseln ihre Regeln nur auf Wunsch.
+
+## Vorheriger Stand: Kampferöffnung und Heilmagie · Generator 0.26.0
 
 Regelbasis **0.22.0** zählt eine echte überraschende Eröffnung als Zug der
 ersten Runde. Bei kampfbereiten Gegnern kommt die Zugfolge vor der erzählten
