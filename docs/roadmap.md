@@ -31,7 +31,9 @@ Umfang und Reihenfolge wählen wir gemeinsam; ein weiterer Spieltest ist keine V
   Reaktionsangebote sind umgesetzt; tatsächliche Befolgung neben Rohwürfen,
   vollständigen Boni, HP, Verbündeten, Schadenswürfeln und Effektende prüfen.
   Den einmaligen Überraschungsangriff vor Initiative aus 0.23, Initiativeboni und einen bedingten ersten Zug
-  im Spielchat erproben. Fahrzeug-/Geschütz-/Flächenwirkung weiter gesondert
+  im längeren Spiel beobachten. Der K3-Kurztest deckt die Eröffnung mit späterem
+  regulärem Zug bereits ab; ein regulärer Initiativesieg der Spielfigur wurde
+  dort nicht separat gespielt. Fahrzeug-/Geschütz-/Flächenwirkung weiter gesondert
   beachten. **Ziel:** Mehrere
   Runden ohne Nachfordern und ohne nachträglich veränderte Treffer/Schusslinien.
   Einfache Vorhaben nicht zerlegen; Fehlschläge kompetenter Figuren plausibel erzählen.
@@ -67,6 +69,9 @@ Umfang und Reihenfolge wählen wir gemeinsam; ein weiterer Spieltest ist keine V
   passenden Spielbedingungen ausschalten können; keine automatische Ausschaltung
   und keine pauschale Absenkung der LP im Standardmodell. Arko und Sarius ersetzen
   keinen gezielten Test des bislang unveränderten Schleichen-/Schadenablaufs.
+  [Kurztest](tests/schleichen-r09-kurztest.md): Verdacht bei uneindeutigem Hinweis,
+  direkte Entdeckung und bewahrter Schleichvorteil vergleichen. Erst danach
+  entscheiden, ob eine Erzählregel präzisiert werden muss; keine Verdachtsleiste.
 - [ ] **R10 · Waffen, Schaden und kritische Treffer.** Tatsächliche Waffenunterschiede
   statt mehr Verbrauch bei gleicher Wirkung prüfen. Kraftbeitrag, Trefferqualität
   einschließlich Schaden 0 sowie natürliche 20/maximalen Schadenswurf vergleichen.
@@ -90,7 +95,9 @@ Umfang und Reihenfolge wählen wir gemeinsam; ein weiterer Spieltest ist keine V
   Zeit, Verletzungen und Finanzen nachvollziehbar halten. Meta-Fragen und
   Verbesserungswahlen (auch per Auswahlbutton) führen nicht zu Figurenrede oder
   Figurenwissen über Regelwerte. Die Ursache beobachteter Grenzübertritte bleibt
-  offen; keine garantierte Chat-Synchronisierung voraussetzen.
+  offen; keine garantierte Chat-Synchronisierung voraussetzen. In längeren Läufen
+  beobachten, ob beiläufige Spielervermutungen ohne neue Belege als Weltfakt
+  behandelt werden.
 - [ ] **R14 · Namen, Motive und Impulshistorie.** Kultur-/Namensimpulse, dosierte
   Motivimpulse und lokale Historie verwendeter Kombinationen prüfen; Ausschöpfung,
   bewusste Wiederholung per Kennung und Festhalten einzelner Achsen berücksichtigen.
@@ -152,11 +159,15 @@ Umfang und Reihenfolge wählen wir gemeinsam; ein weiterer Spieltest ist keine V
   Transformationen/übermächtige Phasen prüfen. Figuren-/Crew-Entwurfsauswahl und
   Impulse getrennt von Auftragsvielfalt bewerten. **Ziel:** Konkrete Fragen mit
   vorhandenen Szenen und freiwilligen Läufen beantworten, keine feste Testzahl.
+  [Langlauf-Vergleich](tests/langlauf-vergleich.md) nach dem R09-Kurztest; ein
+  optionaler vorbereiteter Konfliktentwurf bleibt eine getrennte Prüffrage.
 - [ ] **R25 · Fortsetzung und Pluginverhalten.** Rekonstruktionsfehler von späterem
   Vergessen trennen; Regelversion, Ausnahmen, Würfelauswahl und offene Begleiterentwicklung
   erhalten. Aufrufsymbole, Neuladen, Textlänge, Bilder und wiederholte Motive beobachten.
   **Ziel:** Ehrliche Abdeckung, keine behauptete dauerhafte Aktivierung oder perfekte
-  Wiederherstellung; Ursache vor Zusatzregeln klären. Harmlose Darstellungsfehler
+  Wiederherstellung; Ursache vor Zusatzregeln klären. Auch beobachten, ob
+  „Drastisch“ einen passenden, bereits feststehenden Ausgang erkennbar anders
+  schildert. Harmlose Darstellungsfehler
   nicht unnötig priorisieren.
 - [ ] **R26 · Externe Beta.** Pluginzugang, Umgebung und Kosten vor Einladungen
   klären; kurzen Einstieg und freiwillige Rückmeldung zu Version, Spaß, Korrekturen
