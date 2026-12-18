@@ -1,6 +1,6 @@
 # Roadmap – offene Aufgaben und Entscheidungen
 
-Stand: 20. November 2026 · Generator 0.25.0 · Regelbasis 0.21.0
+Generator 0.26.0 · Regelbasis 0.22.0
 
 Nur offene Arbeit. Die Gruppen zeigen Dringlichkeit, keine freigegebenen Pakete.
 Umfang und Reihenfolge wählen wir gemeinsam; ein weiterer Spieltest ist keine Voraussetzung.
@@ -30,7 +30,9 @@ Umfang und Reihenfolge wählen wir gemeinsam; ein weiterer Spieltest ist keine V
 - [ ] **R04 · Kampfablauf unter längerer Belastung.** K1-Aktionsübersicht und
   Reaktionsangebote sind umgesetzt; tatsächliche Befolgung neben Rohwürfen,
   vollständigen Boni, HP, Verbündeten, Schadenswürfeln und Effektende prüfen.
-  Fahrzeug-/Geschütz-/Flächenwirkung weiter gesondert beachten. **Ziel:** Mehrere
+  Die 0.22-Kampferöffnung, angesagte Initiativeboni und bedingten ersten Zug
+  im Spielchat erproben. Fahrzeug-/Geschütz-/Flächenwirkung weiter gesondert
+  beachten. **Ziel:** Mehrere
   Runden ohne Nachfordern und ohne nachträglich veränderte Treffer/Schusslinien.
   Einfache Vorhaben nicht zerlegen; Fehlschläge kompetenter Figuren plausibel erzählen.
 
@@ -69,7 +71,10 @@ Umfang und Reihenfolge wählen wir gemeinsam; ein weiterer Spieltest ist keine V
   statt mehr Verbrauch bei gleicher Wirkung prüfen. Kraftbeitrag, Trefferqualität
   einschließlich Schaden 0 sowie natürliche 20/maximalen Schadenswurf vergleichen.
   **Ziel:** Erkennbare Stärken/Grenzen, symmetrisch für Spieler und NSC geprüft.
-  Keine beschlossene Schadensverdopplung, automatische Tötung oder D%-Pflicht.
+  Situative Schadensarten mit mehreren unterschiedlichen Begegnungen erproben:
+  erkennbare Wechselwirkungen vor dem Wurf ansagen und Fälle ohne Sonderwirkung
+  zulassen. Keine Typentabelle, beschlossene Schadensverdopplung, automatische
+  Tötung oder D%-Pflicht.
 - [ ] **R11 · Belohnungen und Forschung.** Den gelungenen Mix aus Beute, Käufen
   und Aufwertung bewahren. Manche Funde sollen bestehende Ausrüstung klar verbessern,
   andere eine neue Verwendung eröffnen; keine Verbesserung bei jedem Fund. Verdienten
@@ -106,8 +111,9 @@ Umfang und Reihenfolge wählen wir gemeinsam; ein weiterer Spieltest ist keine V
   Rastzwang oder einen Punktepool, der denselben Effekt hat. Besonders mächtige
   Effekte an kurze (**1 h**) oder vollständige Rast (**8 h**) binden; keine neuen
   Dauerstufen. Absehbare Erholungspausen vor dem Ressourcenentscheid nennen.
-  Bei Heilmagie nur bei echter Unsicherheit würfeln; Kosten und Wirkung klären.
-  Übergang für bestehende Figuren gesondert abstimmen.
+  Die Heilwürfe aus 0.22 im Spielchat erproben; Einsatzkosten, Verfügbarkeit
+  und Stärke in längeren Gruppenkämpfen beobachten. Übergang für bestehende
+  Figuren gesondert abstimmen.
 
 ## 3. Generator und Spieltab – unabhängig umsetzbare Aufgaben
 

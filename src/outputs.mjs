@@ -45,6 +45,7 @@ export function buildPluginPackage(config = defaults, character=null) {
     pluginProfileText(profile, selected, groups),
     ...groups.filter(group=>!profileIds.includes(group.id) && !(character && group.id==='creation')).map(group => `${optionNames[group.id]}: ${pluginChoiceText(group.id,selected[group.id])}`),
     diceText(config) || 'Extra dice: none. Use fixed base damage; attribute checks remain D20.',
+    'Healing spell effect dice are required by Checks and Combat and are independent of optional damage dice.',
     openingText(opening),
     config.crewDocument&&`SEPARATE CREW SPECIFICATIONS\n${draftText(config.crewDocument,'crew')}\n\nThese player-adopted crew facts supplement the world, not the main character sheet. Preserve each person's independent role, affiliation and starting whereabouts. Do not require every member to accompany the hero, override selected companion availability, or grant extra player actions. Clarify consequential conflicts with the profile or confirmed character before play.`,
     ...(character ? [characterText(character), 'Use this confirmed sheet as the starting state and begin the adventure according to the profile.'] : ['Follow the selected character creation method, confirm the draft, then begin the adventure. Ask only for information essential to starting.']),

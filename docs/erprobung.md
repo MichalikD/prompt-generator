@@ -1,6 +1,6 @@
 # Erprobung und Erhaltungsziele
 
-Stand: 20. November 2026. Ergänzt das [Changelog](../CHANGELOG.md);
+Ergänzt das [Changelog](../CHANGELOG.md);
 offene Aufgaben stehen ausschließlich in der [Roadmap](roadmap.md).
 Ausführliche frühere Einordnungen bleiben im [Archiv](roadmap-archiv-bis-0.24.md).
 Keine zweite Aufgabenliste oder verbindliche Spielregelquelle.
@@ -63,11 +63,15 @@ Exporte bleiben außerhalb der Repo; die neutralen K1-Testdaten liegen unter doc
   Grundhandlungen wenig eigenen Nutzen. Abschlüsse und Weiterreisen gelangen;
   ein falscher EXP-Reststand löste trotzdem eine zusätzliche Auswahl aus und
   wurde nach Nachfrage korrigiert.
-- **Sarius (Zwischenstand):** Eigenständige Gefährten tragen Kämpfe, Gespräche und
-  nächste Vorhaben. Beute wurde positiv bewertet: direkter Schadenszuwachs,
-  Aufwertung vorhandener Ausrüstung und ein Fund für eine bislang fehlende
-  Einsatzmöglichkeit. Das Stöbern und Finden funktioniert hier als Alternative
-  zum Kaufen.
+- **Sarius (erfolgreicher Langlauf):** Eigenständige Gefährten tragen Kämpfe,
+  Gespräche, Erkundung und sinnvolle Verteilung direkt nutzbarer Beute. Unterschiedliche
+  Abenteuer fanden lokale Abschlüsse, während weitere Ziele freiwillig offenstanden.
+  Frühere Kontakte, Absprachen und beiläufige Erinnerungen wirkten später weiter;
+  einzelne Zeit- und Meta-Unstimmigkeiten blieben. Die Erzähldynamik ist nicht getrennt
+  von Modell und Einstellungen bewertet. Wiederholt automatische Heilung im Kampf
+  und uneindeutige Kampferöffnungen gaben Anlass für 0.22. Eine situationsabhängige
+  Schadensschwäche war spielerisch nützlich; das belegt noch keine verlässliche
+  Anwendung in anderen Begegnungen.
 - **Taktik und Ablauf:** Gezielte Trefferbeschreibungen änderten die Bewegung
   nicht. Verteidigen und kurzer Rückstoß waren im Duell wenig attraktiv; im Team
   und bei passender Umgebung können sie nützlich bleiben. Eine erst nach dem
@@ -130,3 +134,6 @@ Browserprüfungen und kein neuer Langzeit-Spieltest der veröffentlichten Regeln
 Die Umsetzung von 0.25/0.21 folgt diesen Erkenntnissen. Sie beweist weder langfristige
 Modellbefolgung noch die Balance aller Manöver. Neue Beobachtungen ergänzen diese Übersicht;
 nur daraus abgeleitete offene Arbeit wird in der Roadmap präzisiert.
+
+Die [K2-Kurztests](tests/kampf-k2-kurztest.md) prüfen die 0.22-Regelentscheidungen
+an drei festen Abläufen. Sie ersetzen keine Prüfung der Modellbefolgung im Spielchat.
