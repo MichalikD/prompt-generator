@@ -154,3 +154,21 @@ Fokuskosten für Gruppenheilung funktionierten bei Erfolg und Fehlschlag; im
 Erfolgsfall galt ein gemeinsamer W6 für beide Ziele. Beide Starts enthielten
 die Sollabläufe, benutzten aber abweichende tatsächliche Würfe. Das ist kein
 Nachweis für dieselbe Befolgung im Langlauf.
+
+### R09-Schleich-Kurztest mit Regelbasis 0.23.0
+
+- **Geräusch ohne Sichtkontakt:** Die angekündigte Suche begann nach dem
+  Fehlschlag. Rückzug war möglich; erst weiteres Warten ohne Deckung führte
+  zur direkten Entdeckung. Kein erneuter Schleichwurf für denselben Versuch.
+- **Direkter Blickkontakt:** Der Fehlschlag führte wie angekündigt sofort zur
+  Entdeckung. Eine spätere erfolgreiche Flucht brach die Verfolgung ab,
+  ohne das Wissen der Wache über den Eindringling zurückzusetzen.
+- **Erfolgreiche Annäherung:** Die Wahl zwischen Vorbeigehen und Angriff blieb
+  offen. Der gewählte Angriff wurde einmal vor Initiative abgewickelt. Nach
+  dem regulären Initiativesieg hatte die Spielfigur weiterhin ihren ersten
+  Zug vor der Wache; damit ist der in K3 noch offene Reihenfolgefall beobachtet.
+
+Die Startnachrichten enthielten keine Sollausgänge. Nicht gespielt wurden ein
+Fehlschlag in der dritten Szene, ihre alternativen Handlungen oder ein ganzer
+Kampf. Die drei Ergebnisse rechtfertigen vor dem Langlauf keine Änderung der
+Schleichregel. Die Befolgung in einer freien Kampagne bleibt offen.

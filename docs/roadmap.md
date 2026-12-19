@@ -69,9 +69,10 @@ Umfang und Reihenfolge wählen wir gemeinsam; ein weiterer Spieltest ist keine V
   passenden Spielbedingungen ausschalten können; keine automatische Ausschaltung
   und keine pauschale Absenkung der LP im Standardmodell. Arko und Sarius ersetzen
   keinen gezielten Test des bislang unveränderten Schleichen-/Schadenablaufs.
-  [Kurztest](tests/schleichen-r09-kurztest.md): Verdacht bei uneindeutigem Hinweis,
-  direkte Entdeckung und bewahrter Schleichvorteil vergleichen. Erst danach
-  entscheiden, ob eine Erzählregel präzisiert werden muss; keine Verdachtsleiste.
+  Der [Kurztest](tests/schleichen-r09-kurztest.md) zeigte unter 0.23.0 passende
+  Folgen bei Verdacht, direkter Entdeckung und erfolgreicher Annäherung. Keine
+  Regeländerung vor dem Langlauf. Wirkung und Verlässlichkeit in offenen Szenen
+  weiter beobachten; keine Verdachtsleiste.
 - [ ] **R10 · Waffen, Schaden und kritische Treffer.** Tatsächliche Waffenunterschiede
   statt mehr Verbrauch bei gleicher Wirkung prüfen. Kraftbeitrag, Trefferqualität
   einschließlich Schaden 0 sowie natürliche 20/maximalen Schadenswurf vergleichen.
